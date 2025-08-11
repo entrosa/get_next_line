@@ -6,7 +6,7 @@
 /*   By: brfialho <brfialho@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/29 20:14:15 by brfialho          #+#    #+#             */
-/*   Updated: 2025/08/11 13:43:47 by brfialho         ###   ########.fr       */
+/*   Updated: 2025/08/11 13:54:48 by brfialho         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,15 +14,7 @@
 # define GET_NEXT_LINE_H
 
 # include <stdlib.h>
-# include <fcntl.h>
 # include <unistd.h>
-
-typedef struct s_gnl
-{
-	char	*line;
-	int		eol;
-	int		b_read;
-}	t_gnl;
 
 # ifndef BUFFER_SIZE
 #  define BUFFER_SIZE 42
